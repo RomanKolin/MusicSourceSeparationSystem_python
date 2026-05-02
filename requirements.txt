@@ -1,0 +1,11 @@
+flask
+demucs
+musdb
+torch
+torchaudio
+librosa
+pydub
+soundfile
+numpy
+pandas
+matplotlib

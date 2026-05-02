@@ -1,0 +1,7 @@
+services:
+  musicsourceseparationsystem:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./cache:/app/cache

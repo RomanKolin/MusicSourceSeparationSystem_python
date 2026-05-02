@@ -1,0 +1,6 @@
+body{font-family: "Times New Roman"}
+a{font-family: "Times New Roman"; font-size: 20px; text-decoration: none; color: #000000}
+#p1_dnd{font-family: "Times New Roman"; font-size: 24px}
+#p2_download{font-family: "Times New Roman"; font-size: 20px}
+#div1_dnd, #div2_download{display: flex; justify-content: center; align-items: center; width: 350px; height: 50px; margin: 0 auto; background-color: #FFFFFF}
+#div1_dnd:hover, #div1_dnd.hover{background-color: color-mix(in srgb, #FFFFFF 95%, black)}
